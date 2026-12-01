@@ -3,3 +3,5 @@
 <img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/b0566eba-4b84-4f3f-b63d-3c6734461091" />
 
 <img width="990" height="461" alt="Screenshot 2026-12-01 at 08 00 21" src="https://github.com/user-attachments/assets/aec08413-fd73-4709-9074-765fdff3faac" />
+
+* https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=ASIR&referer=search-filtered&page=1&sortBy=RELEVANCE&onlyForeignCountry=false&sinceDate=ANY&salaryMin=28000&salaryPeriod=YEAR&salaryType=GROSS
